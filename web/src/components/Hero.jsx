@@ -362,7 +362,7 @@ export const Hero = () => {
       </div>
 
       {/* Marquee stays in the first screen - shrink-0 so the photo yields, not this strip. */}
-      <div className="mt-auto w-full shrink-0 pt-2 md:pt-3">
+      <div className="hero-marquee mt-auto w-full shrink-0 pt-2 md:pt-3">
         <div className="mx-auto max-w-[1240px] px-5 pb-3 md:px-12 md:pb-3">
           <div className="relative h-px bg-ink/20">
             <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-bone px-3">
