@@ -468,9 +468,19 @@ export const ProjectsSection = () => {
               className="mt-16 md:mt-20"
             >
               <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
-                {tools.map((p) => (
-                  <CompactProject key={p.id} project={p} {...compactProps} />
-                ))}
+                {tools.map((p) =>
+                  p.id === "en-es-localization" ? (
+                    <div key={p.id} className="md:col-span-2">
+                      <ProjectStrip
+                        project={p}
+                        mediaOnLeft={true}
+                        {...compactProps}
+                      />
+                    </div>
+                  ) : (
+                    <CompactProject key={p.id} project={p} {...compactProps} />
+                  ),
+                )}
               </div>
             </LaneBlock>
           ) : null}
